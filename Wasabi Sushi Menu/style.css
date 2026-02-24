@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    background-color: white;
+    font-family: 'Roboto';
+}
+
+#main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-header {
+    margin: 16px 0 10px 0;
+}
+
+.menu-header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.menu-grid {
+    width: 95%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: row;    
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.menu-item {
+    width: 32%;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+.menu-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.menu-item h3 {
+    margin: 6px 0 2px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.menu-item h3::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border: 1px solid black;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.menu-item p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.3;
+    color: #444;
+}
+
+#zoomImg {
+    width: 100%;
+    max-width: 400px;
+    cursor: pointer;
+    transition: transform 0.25s ease; 
+}
+
+#zoomImg.zoomed {
+    transform: scale(1.5); 
+}
+
+@media (max-width: 640px) {
+    .menu-item {
+        width: 100%;
+    }
+
+    .menu-header h1 {
+        font-size: 18px;
+    }
+
+    .menu-item h3 {
+        font-size: 15px;
+    }
+
+    .menu-item p {
+        font-size: 12px;
+    }
+}
